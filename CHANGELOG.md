@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the cpu cookbook.
 
+## [4.0.1](https://github.com/sous-chefs/cpu/compare/v4.0.0...v4.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([79e55f4](https://github.com/sous-chefs/cpu/commit/79e55f42a72348e32709a70d5a0410a398203efd))
+
 ## [4.0.0](https://github.com/sous-chefs/cpu/compare/v3.0.14...v4.0.0) (2026-04-22)
 
 
